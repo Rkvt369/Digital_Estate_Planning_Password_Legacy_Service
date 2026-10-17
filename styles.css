@@ -255,22 +255,50 @@ header #desktop-nav + div a[href*="signup"] {
   box-sizing: border-box !important;
 }
 
-/* Strict responsive visibility rules to prevent header button clipping/overflow */
-.hidden,
-header .hidden,
-header a.hidden {
-  display: none !important;
-}
+/* Explicit Responsive Header Navigation Rules (Desktop Web View, Tablet, Mobile) */
 
-@media (max-width: 639px) {
-  header a.sm\:inline-flex,
-  header .sm\:inline-flex.hidden,
-  header .hidden {
+/* Desktop Web View (>= 1024px: all desktop, laptop, and web screens) */
+@media (min-width: 1024px) {
+  #desktop-nav,
+  header #desktop-nav,
+  nav#desktop-nav {
+    display: flex !important;
+  }
+  header .hidden.xl\:flex,
+  header .hidden.lg\:flex,
+  header #desktop-nav + div {
+    display: flex !important;
+  }
+  header #desktop-nav + div a[href*="signup"] {
+    display: inline-flex !important;
+  }
+  .xl\:hidden,
+  .lg\:hidden,
+  header .xl\:hidden,
+  header .lg\:hidden {
+    display: none !important;
+  }
+  #mobile-menu {
     display: none !important;
   }
 }
 
-@media (min-width: 640px) and (max-width: 1279px) {
+/* Tablet View (640px to 1023px) */
+@media (min-width: 640px) and (max-width: 1023px) {
+  #desktop-nav,
+  header #desktop-nav,
+  nav#desktop-nav,
+  header .hidden.xl\:flex,
+  header .hidden.lg\:flex,
+  header #desktop-nav + div {
+    display: none !important;
+  }
+  .xl\:hidden,
+  .lg\:hidden,
+  header .xl\:hidden,
+  header .lg\:hidden {
+    display: flex !important;
+  }
   header a.sm\:inline-flex {
     display: inline-flex !important;
     height: 2.25rem !important;
@@ -286,11 +314,24 @@ header a.hidden {
   }
 }
 
-@media (min-width: 1280px) {
-  header #desktop-nav + div a[href*="signup"] {
-    display: inline-flex !important;
+/* Mobile View (< 640px) */
+@media (max-width: 639px) {
+  #desktop-nav,
+  header #desktop-nav,
+  nav#desktop-nav,
+  header .hidden.xl\:flex,
+  header .hidden.lg\:flex,
+  header #desktop-nav + div {
+    display: none !important;
   }
-  .xl\:hidden {
+  .xl\:hidden,
+  .lg\:hidden,
+  header .xl\:hidden,
+  header .lg\:hidden {
+    display: flex !important;
+  }
+  header a.sm\:inline-flex,
+  header a[href*="signup"].sm\:inline-flex {
     display: none !important;
   }
 }

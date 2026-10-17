@@ -58,12 +58,12 @@ def get_header(active_page="index.html"):
         </div>
 
         <!-- Desktop Nav -->
-        <nav class="hidden xl:flex gap-4 2xl:gap-6 items-center" id="desktop-nav">
+        <nav class="hidden lg:flex gap-4 xl:gap-5 2xl:gap-6 items-center" id="desktop-nav">
           {''.join(desktop_nav_links)}
         </nav>
 
         <!-- Desktop Actions & CTAs -->
-        <div class="hidden xl:flex items-center gap-3">
+        <div class="hidden lg:flex items-center gap-3">
           <!-- Toggles -->
           <button id="theme-toggle" class="w-9 h-9 rounded-lg flex items-center justify-center bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition" aria-label="Toggle Theme" title="Toggle Dark/Light Mode">
             <i class="fa-solid fa-moon dark:hidden"></i>
@@ -81,9 +81,9 @@ def get_header(active_page="index.html"):
         </div>
 
         <!-- Mobile & Tablet Actions & Menu Button -->
-        <div class="flex items-center xl:hidden gap-2 sm:gap-3 flex-shrink-0">
+        <div class="flex items-center lg:hidden gap-2 sm:gap-3 flex-shrink-0">
           <!-- Tablet Quick CTA -->
-          <a href="signup.html" class="hidden sm:inline-flex xl:hidden bg-indigo-600 hover:bg-indigo-700 text-white px-3.5 py-2 rounded-lg text-xs font-bold transition shadow-sm items-center gap-1.5 whitespace-nowrap">
+          <a href="signup.html" class="hidden sm:inline-flex lg:hidden bg-indigo-600 hover:bg-indigo-700 text-white px-3.5 py-2 rounded-lg text-xs font-bold transition shadow-sm items-center gap-1.5 whitespace-nowrap">
             <span>Get Started</span>
             <i class="fa-solid fa-arrow-right text-[10px]"></i>
           </a>
@@ -99,7 +99,7 @@ def get_header(active_page="index.html"):
     </div>
 
     <!-- Mobile & Tablet Menu Panel -->
-    <div id="mobile-menu" class="hidden xl:hidden bg-white/95 dark:bg-gray-900/95 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 shadow-2xl max-h-[calc(100vh-5rem)] overflow-y-auto">
+    <div id="mobile-menu" class="hidden lg:hidden bg-white/95 dark:bg-gray-900/95 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 shadow-2xl max-h-[calc(100vh-5rem)] overflow-y-auto">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-6 space-y-4">
         
         <!-- Primary Navigation: 1 col on mobile, 2 cols on tablet -->
