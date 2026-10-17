@@ -65,15 +65,15 @@
 <body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 font-sans min-h-screen flex flex-col transition-colors duration-300">
   
   
-  <!-- HEADER -->
+    <!-- HEADER -->
   <header class="fixed w-full top-0 z-50 transition-all duration-300 bg-white/95 dark:bg-gray-900/95 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 shadow-sm" id="header">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-20">
         
         <!-- Logo -->
-        <div class="flex-shrink-0 flex items-center">
-          <a href="index.html" class="flex items-center gap-3 group">
-            <div class="w-10 h-10 bg-gradient-to-tr from-indigo-600 to-indigo-500 rounded-xl flex items-center justify-center text-white font-bold text-xl group-hover:scale-105 transition-transform shadow-md shadow-indigo-600/30">
+        <div class="flex-shrink-0 flex items-center min-w-0">
+          <a href="index.html" class="flex items-center gap-2.5 sm:gap-3 group">
+            <div class="w-10 h-10 bg-gradient-to-tr from-indigo-600 to-indigo-500 rounded-xl flex items-center justify-center text-white font-bold text-xl group-hover:scale-105 transition-transform shadow-md shadow-indigo-600/30 flex-shrink-0 logo-box">
               <i class="fa-solid fa-shield-halved"></i>
             </div>
             <div class="flex flex-col">
@@ -106,46 +106,69 @@
           </a>
         </div>
 
-        <!-- Mobile Menu Button -->
-        <div class="flex items-center xl:hidden gap-3">
-          <button id="mobile-theme-toggle-quick" class="w-9 h-9 rounded-lg flex items-center justify-center bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300" aria-label="Toggle Theme">
+        <!-- Mobile & Tablet Actions & Menu Button -->
+        <div class="flex items-center xl:hidden gap-2 sm:gap-3 flex-shrink-0">
+          <!-- Tablet Quick CTA -->
+          <a href="signup.html" class="hidden sm:inline-flex xl:hidden bg-indigo-600 hover:bg-indigo-700 text-white px-3.5 py-2 rounded-lg text-xs font-bold transition shadow-sm items-center gap-1.5 whitespace-nowrap">
+            <span>Get Started</span>
+            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </a>
+          <button id="mobile-theme-toggle-quick" class="w-10 h-10 rounded-lg flex items-center justify-center bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition" aria-label="Toggle Theme" title="Toggle Theme">
             <i class="fa-solid fa-moon dark:hidden"></i>
             <i class="fa-solid fa-sun hidden dark:block"></i>
           </button>
-          <button id="mobile-menu-btn" class="text-gray-600 dark:text-gray-300 hover:text-indigo-600 transition p-2 focus:outline-none" aria-label="Open Menu">
-            <i class="fa-solid fa-bars text-2xl"></i>
+          <button id="mobile-menu-btn" class="w-10 h-10 rounded-lg flex items-center justify-center bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:text-indigo-600 dark:hover:text-indigo-400 hover:bg-gray-200 dark:hover:bg-gray-700 transition focus:outline-none" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            <i class="fa-solid fa-bars text-xl transition-transform duration-200"></i>
           </button>
         </div>
       </div>
     </div>
 
-    <!-- Mobile Menu Panel -->
-    <div id="mobile-menu" class="hidden xl:hidden bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 shadow-xl max-h-[85vh] overflow-y-auto">
-      <div class="px-4 pt-3 pb-6 space-y-1">
-        <a href="index.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">Home</a><a href="home2.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">Home 2</a><a href="about.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">About</a><a href="digital-estate-planning.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">Planning</a><a href="security-privacy.html" class="block px-3 py-2 rounded-lg text-sm font-medium bg-indigo-50 dark:bg-indigo-900/50 text-indigo-600 dark:text-indigo-400 font-bold">Security</a><a href="resources-guide.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">Resource</a><a href="dashboard.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">Dashboard</a><a href="contact.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">Contact</a>
+    <!-- Mobile & Tablet Menu Panel -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white/95 dark:bg-gray-900/95 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 shadow-2xl max-h-[calc(100vh-5rem)] overflow-y-auto">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-6 space-y-4">
         
-        <div class="border-t border-gray-200 dark:border-gray-800 pt-3 mt-3 grid grid-cols-3 gap-2 text-center">
-          <a href="about.html" class="px-2 py-1.5 rounded bg-gray-50 dark:bg-gray-800 text-xs text-gray-600 dark:text-gray-400 hover:text-indigo-600">About</a>
-          <a href="blog.html" class="px-2 py-1.5 rounded bg-gray-50 dark:bg-gray-800 text-xs text-gray-600 dark:text-gray-400 hover:text-indigo-600">Blog</a>
-          <a href="contact.html" class="px-2 py-1.5 rounded bg-gray-50 dark:bg-gray-800 text-xs text-gray-600 dark:text-gray-400 hover:text-indigo-600">Contact</a>
+        <!-- Primary Navigation: 1 col on mobile, 2 cols on tablet -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-2">
+          <a href="index.html" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm transition text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 font-medium"><i class="fa-solid fa-house w-5 text-indigo-500"></i><span>Home</span></a><a href="home2.html" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm transition text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 font-medium"><i class="fa-solid fa-layer-group w-5 text-indigo-500"></i><span>Home 2</span></a><a href="about.html" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm transition text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 font-medium"><i class="fa-solid fa-circle-info w-5 text-indigo-500"></i><span>About</span></a><a href="digital-estate-planning.html" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm transition text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 font-medium"><i class="fa-solid fa-file-signature w-5 text-indigo-500"></i><span>Planning</span></a><a href="security-privacy.html" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm transition bg-indigo-50 dark:bg-indigo-900/50 text-indigo-600 dark:text-indigo-400 font-bold"><i class="fa-solid fa-shield-halved w-5 text-indigo-500"></i><span>Security</span></a><a href="resources-guide.html" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm transition text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 font-medium"><i class="fa-solid fa-book-open w-5 text-indigo-500"></i><span>Resource</span></a><a href="dashboard.html" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm transition text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 font-medium"><i class="fa-solid fa-gauge-high w-5 text-indigo-500"></i><span>Dashboard</span></a><a href="contact.html" class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm transition text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 font-medium"><i class="fa-solid fa-envelope w-5 text-indigo-500"></i><span>Contact</span></a>
+        </div>
+        
+        <!-- Secondary Knowledge & Auth Row -->
+        <div class="border-t border-gray-200 dark:border-gray-800 pt-3 grid grid-cols-3 gap-2 text-center">
+          <a href="blog.html" class="px-2 py-2 rounded-lg bg-gray-50 dark:bg-gray-800/60 text-xs font-semibold text-gray-700 dark:text-gray-300 hover:text-indigo-600 transition flex items-center justify-center gap-1.5">
+            <i class="fa-solid fa-newspaper text-indigo-500"></i>
+            <span>Blog</span>
+          </a>
+          <a href="login.html" class="px-2 py-2 rounded-lg bg-gray-50 dark:bg-gray-800/60 text-xs font-semibold text-gray-700 dark:text-gray-300 hover:text-indigo-600 transition flex items-center justify-center gap-1.5">
+            <i class="fa-solid fa-arrow-right-to-bracket text-indigo-500"></i>
+            <span>Sign In</span>
+          </a>
+          <a href="signup.html" class="px-2 py-2 rounded-lg bg-gray-50 dark:bg-gray-800/60 text-xs font-semibold text-gray-700 dark:text-gray-300 hover:text-indigo-600 transition flex items-center justify-center gap-1.5">
+            <i class="fa-solid fa-user-plus text-indigo-500"></i>
+            <span>Register</span>
+          </a>
         </div>
 
-        <div class="border-t border-gray-200 dark:border-gray-800 pt-4 mt-3 flex items-center gap-3">
-          <button id="mobile-theme-toggle" class="flex-1 flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 dark:bg-gray-800 rounded-lg text-xs font-medium text-gray-700 dark:text-gray-300">
+        <!-- Preferences: Theme & RTL Toggles -->
+        <div class="border-t border-gray-200 dark:border-gray-800 pt-3 flex items-center gap-3">
+          <button id="mobile-theme-toggle" class="flex-1 flex items-center justify-center gap-2 px-3 py-2.5 bg-gray-100 dark:bg-gray-800 rounded-xl text-xs font-bold text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition">
             <i class="fa-solid fa-moon dark:hidden"></i>
             <i class="fa-solid fa-sun hidden dark:block"></i>
             <span class="dark:hidden">Dark Mode</span>
             <span class="hidden dark:inline">Light Mode</span>
           </button>
-          <button id="mobile-rtl-toggle" class="flex-1 px-3 py-2 bg-gray-100 dark:bg-gray-800 rounded-lg text-xs font-bold text-gray-700 dark:text-gray-300">Toggle RTL</button>
+          <button id="mobile-rtl-toggle" class="flex-1 px-3 py-2.5 bg-gray-100 dark:bg-gray-800 rounded-xl text-xs font-bold text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition">Toggle RTL / LTR</button>
         </div>
 
-        <div class="grid grid-cols-1 gap-2 mt-4">
-          <a href="signup.html" class="w-full flex items-center justify-center gap-2 py-2.5 bg-indigo-600 text-white rounded-lg text-sm font-semibold shadow-md shadow-indigo-600/30">
-            Get Started
+        <!-- Action CTAs: 1 col on mobile, 2 cols on tablet -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+          <a href="signup.html" class="w-full flex items-center justify-center gap-2 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl text-sm font-bold shadow-md shadow-indigo-600/30 transition">
+            <span>Get Started</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
           </a>
-          <a href="resources-guide.html" class="w-full flex items-center justify-center gap-2 py-2 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-lg text-xs font-medium">
-            <i class="fa-solid fa-compass"></i> Explore Digital Legacy Planning
+          <a href="resources-guide.html" class="w-full flex items-center justify-center gap-2 py-3 bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 text-gray-700 dark:text-gray-300 rounded-xl text-xs font-bold transition">
+            <i class="fa-solid fa-compass text-indigo-500"></i>
+            <span>Explore Digital Legacy Planning</span>
           </a>
         </div>
       </div>
@@ -178,15 +201,15 @@
         </p>
         <div class="flex flex-wrap justify-center gap-4 pt-2">
           <!-- Required CTA -->
-          <a href="signup.html" class="px-7 py-3.5 bg-indigo-600 hover:bg-indigo-500 text-white rounded-xl font-bold text-sm transition shadow-lg shadow-indigo-600/30 flex items-center gap-2">
+          <a href="signup.html" class="px-6 py-3.5 bg-indigo-600 hover:bg-indigo-500 text-white rounded-xl font-bold text-base min-h-[50px] inline-flex items-center justify-center gap-2 transition shadow-lg shadow-indigo-600/30">
             Get Started
           </a>
           <!-- Required CTA -->
-          <a href="digital-estate-planning.html" class="px-6 py-3.5 border border-indigo-400 text-indigo-300 hover:bg-indigo-950/60 font-bold rounded-xl text-sm transition flex items-center gap-2">
+          <a href="digital-estate-planning.html" class="px-6 py-3.5 border border-indigo-400 text-indigo-300 hover:bg-indigo-950/60 font-bold rounded-xl text-base min-h-[50px] inline-flex items-center justify-center gap-2 transition">
             <i class="fa-solid fa-file-signature"></i> Create Your Digital Will
           </a>
           <!-- Required CTA -->
-          <a href="resources-guide.html" class="px-6 py-3.5 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-xl text-sm transition flex items-center gap-2">
+          <a href="resources-guide.html" class="px-6 py-3.5 bg-white/10 hover:bg-white/20 text-white font-bold rounded-xl text-base min-h-[50px] inline-flex items-center justify-center gap-2 transition">
             <i class="fa-solid fa-compass"></i> Explore Digital Legacy Planning
           </a>
         </div>
@@ -504,11 +527,11 @@
             </div>
 
             <div class="pt-2 flex flex-wrap gap-4 items-center">
-              <a href="signup.html" class="px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl text-sm font-bold shadow-md shadow-indigo-600/25 transition flex items-center gap-2">
+              <a href="signup.html" class="px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl text-sm font-bold shadow-md shadow-indigo-600/25 transition min-h-[44px] inline-flex items-center justify-center gap-2">
                 <span>Start Zero-Knowledge Vault</span>
                 <i class="fa-solid fa-arrow-right text-xs"></i>
               </a>
-              <a href="resources-guide.html" class="px-5 py-3 border border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-300 hover:border-indigo-600 rounded-xl text-sm font-semibold transition">
+              <a href="resources-guide.html" class="px-6 py-3 border border-gray-300 dark:border-gray-700 text-gray-700 dark:text-gray-300 hover:border-indigo-600 rounded-xl text-sm font-semibold transition min-h-[44px] inline-flex items-center justify-center gap-2">
                 Read Encryption Architecture
               </a>
             </div>

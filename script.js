@@ -58,15 +58,59 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // Mobile Menu
+  // Mobile & Tablet Menu
   const mobileMenuBtn = document.getElementById('mobile-menu-btn');
   const mobileMenu = document.getElementById('mobile-menu');
+  
+  const setMobileMenuState = (isOpen) => {
+    if (!mobileMenu || !mobileMenuBtn) return;
+    const icon = mobileMenuBtn.querySelector('i');
+    if (isOpen) {
+      mobileMenu.classList.remove('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', 'true');
+      if (icon) {
+        icon.classList.remove('fa-bars');
+        icon.classList.add('fa-xmark');
+      }
+    } else {
+      mobileMenu.classList.add('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      if (icon) {
+        icon.classList.remove('fa-xmark');
+        icon.classList.add('fa-bars');
+      }
+    }
+  };
+
   if (mobileMenuBtn && mobileMenu) {
-    mobileMenuBtn.addEventListener('click', () => {
-      mobileMenu.classList.toggle('hidden');
+    mobileMenuBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isClosed = mobileMenu.classList.contains('hidden');
+      setMobileMenuState(isClosed);
     });
 
-    // Close menu when clicking a link
+    // Close menu when clicking outside
+    document.addEventListener('click', (e) => {
+      if (!mobileMenu.contains(e.target) && !mobileMenuBtn.contains(e.target) && !mobileMenu.classList.contains('hidden')) {
+        setMobileMenuState(false);
+      }
+    });
+
+    // Close on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+        setMobileMenuState(false);
+      }
+    });
+
+    // Close when resizing beyond tablet breakpoint (xl: 1280px)
+    window.addEventListener('resize', () => {
+      if (window.innerWidth >= 1280 && !mobileMenu.classList.contains('hidden')) {
+        setMobileMenuState(false);
+      }
+    });
+
+    // Close menu when clicking any link inside
     const mobileLinks = mobileMenu.querySelectorAll('a');
     const currentPath = window.location.pathname.split('/').pop() || 'index.html';
     
@@ -74,12 +118,68 @@ document.addEventListener('DOMContentLoaded', () => {
       // Highlight active link
       const linkPath = link.getAttribute('href');
       if (linkPath === currentPath) {
-        link.classList.add('bg-indigo-50', 'dark:bg-indigo-900/50', 'text-indigo-600', 'dark:text-indigo-400');
-        link.classList.remove('text-gray-900', 'dark:text-white', 'hover:bg-gray-50', 'dark:hover:bg-gray-800');
+        link.classList.add('bg-indigo-50', 'dark:bg-indigo-900/50', 'text-indigo-600', 'dark:text-indigo-400', 'font-bold');
+        link.classList.remove('text-gray-700', 'dark:text-gray-300');
       }
 
       link.addEventListener('click', () => {
-        mobileMenu.classList.add('hidden');
+        setMobileMenuState(false);
+      });
+    });
+  }
+
+  // Dashboard Mobile & Tablet Menu
+  const dashMenuBtn = document.getElementById('dashboard-menu-btn');
+  const dashMenu = document.getElementById('dashboard-mobile-menu');
+
+  const setDashMenuState = (isOpen) => {
+    if (!dashMenu || !dashMenuBtn) return;
+    const icon = dashMenuBtn.querySelector('i');
+    if (isOpen) {
+      dashMenu.classList.remove('hidden');
+      dashMenuBtn.setAttribute('aria-expanded', 'true');
+      if (icon) {
+        icon.classList.remove('fa-bars');
+        icon.classList.add('fa-xmark');
+      }
+    } else {
+      dashMenu.classList.add('hidden');
+      dashMenuBtn.setAttribute('aria-expanded', 'false');
+      if (icon) {
+        icon.classList.remove('fa-xmark');
+        icon.classList.add('fa-bars');
+      }
+    }
+  };
+
+  if (dashMenuBtn && dashMenu) {
+    dashMenuBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isClosed = dashMenu.classList.contains('hidden');
+      setDashMenuState(isClosed);
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!dashMenu.contains(e.target) && !dashMenuBtn.contains(e.target) && !dashMenu.classList.contains('hidden')) {
+        setDashMenuState(false);
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !dashMenu.classList.contains('hidden')) {
+        setDashMenuState(false);
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth >= 1024 && !dashMenu.classList.contains('hidden')) {
+        setDashMenuState(false);
+      }
+    });
+
+    dashMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        setDashMenuState(false);
       });
     });
   }
