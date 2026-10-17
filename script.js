@@ -1,6 +1,10 @@
 document.addEventListener('DOMContentLoaded', () => {
   // Theme Toggle
-  const themeToggles = [document.getElementById('theme-toggle'), document.getElementById('mobile-theme-toggle')];
+  const themeToggles = [
+    document.getElementById('theme-toggle'), 
+    document.getElementById('mobile-theme-toggle'),
+    document.getElementById('mobile-theme-toggle-quick')
+  ];
   
   const applyTheme = (theme) => {
     if (theme === 'dark') {

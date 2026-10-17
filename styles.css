@@ -53,3 +53,85 @@ body {
 .nav-link:hover::after, .nav-link.active::after {
   width: 100%;
 }
+
+/* ==========================================================================
+   LOGO SHAPE PROTECTION (Always perfect rounded-xl square)
+   ========================================================================== */
+.logo-box,
+header .w-10,
+footer .w-10 {
+  width: 2.5rem !important;
+  height: 2.5rem !important;
+  min-width: 2.5rem !important;
+  min-height: 2.5rem !important;
+  max-width: 2.5rem !important;
+  max-height: 2.5rem !important;
+  border-radius: 0.75rem !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0 !important;
+}
+
+/* ==========================================================================
+   CARDS EVEN TEXT & HEIGHT ALIGNMENT IN TAB (TABLET 768px) & DESKTOP VIEWS
+   Ensures headings, body text, and bottom checklists start and end evenly
+   ========================================================================== */
+
+/* Tablet ("Tab View" >= 640px) & Desktop Even Card Alignment */
+@media (min-width: 640px) {
+  /* 1. Ensure all grid cards in main content stretch to full equal height in their row */
+  main .grid > div.rounded-2xl,
+  main .grid > div.rounded-xl,
+  main .grid > div.rounded-3xl,
+  main .grid > article,
+  .card,
+  .feature-card {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    height: 100% !important;
+  }
+
+  /* 2. Equalize card title start-lines & heights so paragraphs start at the exact same vertical offset */
+  main .grid .rounded-2xl h3,
+  main .grid .rounded-xl h3,
+  main .grid .rounded-3xl h3,
+  main .grid .p-6 h3,
+  main .grid .p-8 h3,
+  .card h3,
+  .card-title,
+  .vault-card-title {
+    min-height: 4.25rem !important;
+    display: flex !important;
+    align-items: flex-start !important;
+    line-height: 1.35 !important;
+    hyphens: none !important;
+    -webkit-hyphens: none !important;
+  }
+
+  /* 3. Card text starts and ends cleanly without awkward hyphen splits */
+  main .grid .rounded-2xl p,
+  main .grid .rounded-xl p,
+  main .grid .rounded-3xl p,
+  .card p,
+  .card-body p,
+  .vault-card-text {
+    hyphens: none !important;
+    -webkit-hyphens: none !important;
+    line-height: 1.625;
+    text-wrap: pretty;
+  }
+
+  /* 4. Bottom action buttons, lists, and checklists end evenly at the bottom */
+  main .grid .rounded-2xl ul,
+  main .grid .rounded-xl ul,
+  main .grid .rounded-3xl ul,
+  main .grid .p-6 ul,
+  main .grid .p-8 ul,
+  main .grid .mt-auto {
+    margin-top: auto !important;
+  }
+}
+

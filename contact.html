@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Us | LegacyVault - Digital Estate & Password Legacy Service</title>
-  <meta name="description" content="Secure your digital legacy, manage passwords, and ensure your loved ones have secure access to your digital estate with LegacyVault.">
+  <title>Contact & Support | LegacyVault - Digital Estate & Password Legacy Service</title>
+  <meta name="description" content="Secure, catalog, and legally transfer passwords, digital assets, and legacy instructions with LegacyVault - Digital Estate Planning & Password Legacy Service.">
   
   <!-- Favicon -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='100' fill='%234f46e5' /%3E%3Cg transform='translate(128, 128) scale(0.5)' fill='%23ffffff'%3E%3Cpath d='M256 0c-14.7 0-28.7 6-39 16.7L42.5 197.3C15.3 225 0 263.6 0 304v96c0 61.9 50.1 112 112 112h144V0z' /%3E%3Cpath opacity='0.75' d='M256 0v512h144c61.9 0 112-50.1 112-112v-96c0-40.4-15.3-79-42.5-106.7L295 16.7C284.7 6 270.7 0 256 0z' /%3E%3C/g%3E%3C/svg%3E" type="image/svg+xml">
 
-  <!-- Fonts -->
+  <!-- Google Fonts: Inter & Outfit -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
   <!-- FontAwesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -34,10 +34,15 @@
             indigo: {
               50: '#eef2ff',
               100: '#e0e7ff',
+              200: '#c7d2fe',
+              300: '#a5b4fc',
+              400: '#818cf8',
               500: '#6366f1',
               600: '#4f46e5',
               700: '#4338ca',
+              800: '#3730a3',
               900: '#312e81',
+              950: '#1e1b4b',
             }
           },
           animation: {
@@ -61,78 +66,87 @@
   
   
   <!-- HEADER -->
-  <header class="fixed w-full top-0 z-50 transition-all duration-300" id="header">
-    <div class="bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex justify-between items-center h-20">
-          
-          <!-- Logo -->
-          <div class="flex-shrink-0 flex items-center">
-            <a href="index.html" class="flex items-center gap-2 group">
-              <div class="w-10 h-10 bg-indigo-600 rounded-lg flex items-center justify-center text-white font-bold text-xl group-hover:bg-indigo-700 transition">
-                <i class="fa-solid fa-shield-halved"></i>
-              </div>
-              <span class="font-bold text-2xl text-gray-900 dark:text-white tracking-tight">Legacy<span class="text-indigo-600 dark:text-indigo-400">Vault</span></span>
-            </a>
-          </div>
+  <header class="fixed w-full top-0 z-50 transition-all duration-300 bg-white/95 dark:bg-gray-900/95 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 shadow-sm" id="header">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <!-- Logo -->
+        <div class="flex-shrink-0 flex items-center">
+          <a href="index.html" class="flex items-center gap-3 group">
+            <div class="w-10 h-10 bg-gradient-to-tr from-indigo-600 to-indigo-500 rounded-xl flex items-center justify-center text-white font-bold text-xl group-hover:scale-105 transition-transform shadow-md shadow-indigo-600/30">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-bold text-xl sm:text-2xl text-gray-900 dark:text-white tracking-tight leading-none">Legacy<span class="text-indigo-600 dark:text-indigo-400">Vault</span></span>
+              <span class="text-[10px] text-gray-500 dark:text-gray-400 font-medium tracking-wide uppercase mt-0.5">Digital Estate & Password Legacy</span>
+            </div>
+          </a>
+        </div>
 
-          <!-- Desktop Nav -->
-          <nav class="hidden lg:flex gap-8 items-center" id="desktop-nav">
-            <a href="index.html" class="nav-link text-gray-600 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 font-medium transition">Home 1</a>
-            <a href="home2.html" class="nav-link text-gray-600 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 font-medium transition">Home 2</a>
-            <a href="about.html" class="nav-link text-gray-600 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 font-medium transition">About</a>
-            <a href="blog.html" class="nav-link text-gray-600 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 font-medium transition">Blog</a>
-            <a href="contact.html" class="nav-link text-gray-600 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 font-medium transition">Contact</a>
-            <a href="dashboard.html" class="nav-link text-gray-600 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 font-medium transition">Dashboard</a>
-          </nav>
+        <!-- Desktop Nav -->
+        <nav class="hidden xl:flex gap-4 2xl:gap-6 items-center" id="desktop-nav">
+          <a href="index.html" class="nav-link text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 font-medium transition text-sm whitespace-nowrap">Home</a><a href="home2.html" class="nav-link text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 font-medium transition text-sm whitespace-nowrap">Home 2</a><a href="about.html" class="nav-link text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 font-medium transition text-sm whitespace-nowrap">About</a><a href="digital-estate-planning.html" class="nav-link text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 font-medium transition text-sm whitespace-nowrap">Planning</a><a href="security-privacy.html" class="nav-link text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 font-medium transition text-sm whitespace-nowrap">Security</a><a href="resources-guide.html" class="nav-link text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 font-medium transition text-sm whitespace-nowrap">Resource</a><a href="dashboard.html" class="nav-link text-gray-700 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 font-medium transition text-sm whitespace-nowrap">Dashboard</a><a href="contact.html" class="nav-link text-indigo-600 dark:text-indigo-400 font-bold active transition text-sm whitespace-nowrap">Contact</a>
+        </nav>
 
-          <!-- Desktop Actions -->
-          <div class="hidden lg:flex items-center gap-4">
-            <!-- Toggles -->
-            <button id="theme-toggle" class="w-10 h-10 rounded-full flex items-center justify-center bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition" aria-label="Toggle Theme">
-              <i class="fa-solid fa-moon dark:hidden"></i>
-              <i class="fa-solid fa-sun hidden dark:block"></i>
-            </button>
-            <button id="rtl-toggle" class="w-10 h-10 rounded-full flex items-center justify-center bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition font-bold text-sm" aria-label="Toggle RTL">
-              RTL
-            </button>
+        <!-- Desktop Actions & CTAs -->
+        <div class="hidden xl:flex items-center gap-3">
+          <!-- Toggles -->
+          <button id="theme-toggle" class="w-9 h-9 rounded-lg flex items-center justify-center bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition" aria-label="Toggle Theme" title="Toggle Dark/Light Mode">
+            <i class="fa-solid fa-moon dark:hidden"></i>
+            <i class="fa-solid fa-sun hidden dark:block"></i>
+          </button>
+          <button id="rtl-toggle" class="w-9 h-9 rounded-lg flex items-center justify-center bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition font-bold text-xs" aria-label="Toggle RTL" title="Toggle RTL/LTR">
+            RTL
+          </button>
 
-            <!-- Auth -->
-            <a href="signup.html" class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 rounded-lg font-medium transition shadow-lg shadow-indigo-600/30">Get Started</a>
-          </div>
+          <!-- Exact Required CTA: Get Started -->
+          <a href="signup.html" class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition shadow-md shadow-indigo-600/25 flex items-center gap-1.5 whitespace-nowrap">
+            <span>Get Started</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </a>
+        </div>
 
-          <!-- Mobile Menu Button -->
-          <div class="flex items-center lg:hidden gap-4">
-            <button id="mobile-menu-btn" class="text-gray-600 dark:text-gray-300 hover:text-indigo-600 transition p-2">
-              <i class="fa-solid fa-bars text-2xl"></i>
-            </button>
-          </div>
+        <!-- Mobile Menu Button -->
+        <div class="flex items-center xl:hidden gap-3">
+          <button id="mobile-theme-toggle-quick" class="w-9 h-9 rounded-lg flex items-center justify-center bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300" aria-label="Toggle Theme">
+            <i class="fa-solid fa-moon dark:hidden"></i>
+            <i class="fa-solid fa-sun hidden dark:block"></i>
+          </button>
+          <button id="mobile-menu-btn" class="text-gray-600 dark:text-gray-300 hover:text-indigo-600 transition p-2 focus:outline-none" aria-label="Open Menu">
+            <i class="fa-solid fa-bars text-2xl"></i>
+          </button>
         </div>
       </div>
     </div>
 
     <!-- Mobile Menu Panel -->
-    <div id="mobile-menu" class="hidden lg:hidden bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 shadow-xl absolute w-full left-0">
-      <div class="px-4 pt-2 pb-6 space-y-2">
-        <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 dark:text-white hover:bg-gray-50 dark:hover:bg-gray-800">Home 1</a>
-        <a href="home2.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 dark:text-white hover:bg-gray-50 dark:hover:bg-gray-800">Home 2</a>
-        <a href="about.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 dark:text-white hover:bg-gray-50 dark:hover:bg-gray-800">About</a>
-        <a href="blog.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 dark:text-white hover:bg-gray-50 dark:hover:bg-gray-800">Blog</a>
-        <a href="contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 dark:text-white hover:bg-gray-50 dark:hover:bg-gray-800">Contact</a>
-        <a href="dashboard.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 dark:text-white hover:bg-gray-50 dark:hover:bg-gray-800">Dashboard</a>
+    <div id="mobile-menu" class="hidden xl:hidden bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 shadow-xl max-h-[85vh] overflow-y-auto">
+      <div class="px-4 pt-3 pb-6 space-y-1">
+        <a href="index.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">Home</a><a href="home2.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">Home 2</a><a href="about.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">About</a><a href="digital-estate-planning.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">Planning</a><a href="security-privacy.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">Security</a><a href="resources-guide.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">Resource</a><a href="dashboard.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800">Dashboard</a><a href="contact.html" class="block px-3 py-2 rounded-lg text-sm font-medium bg-indigo-50 dark:bg-indigo-900/50 text-indigo-600 dark:text-indigo-400 font-bold">Contact</a>
         
-        <div class="border-t border-gray-200 dark:border-gray-800 pt-4 mt-4 flex items-center justify-between px-3 gap-3">
-          <button id="mobile-theme-toggle" class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 bg-gray-100 dark:bg-gray-800 rounded-lg text-sm font-medium text-gray-700 dark:text-gray-300">
+        <div class="border-t border-gray-200 dark:border-gray-800 pt-3 mt-3 grid grid-cols-3 gap-2 text-center">
+          <a href="about.html" class="px-2 py-1.5 rounded bg-gray-50 dark:bg-gray-800 text-xs text-gray-600 dark:text-gray-400 hover:text-indigo-600">About</a>
+          <a href="blog.html" class="px-2 py-1.5 rounded bg-gray-50 dark:bg-gray-800 text-xs text-gray-600 dark:text-gray-400 hover:text-indigo-600">Blog</a>
+          <a href="contact.html" class="px-2 py-1.5 rounded bg-gray-50 dark:bg-gray-800 text-xs text-gray-600 dark:text-gray-400 hover:text-indigo-600">Contact</a>
+        </div>
+
+        <div class="border-t border-gray-200 dark:border-gray-800 pt-4 mt-3 flex items-center gap-3">
+          <button id="mobile-theme-toggle" class="flex-1 flex items-center justify-center gap-2 px-3 py-2 bg-gray-100 dark:bg-gray-800 rounded-lg text-xs font-medium text-gray-700 dark:text-gray-300">
             <i class="fa-solid fa-moon dark:hidden"></i>
             <i class="fa-solid fa-sun hidden dark:block"></i>
             <span class="dark:hidden">Dark Mode</span>
             <span class="hidden dark:inline">Light Mode</span>
           </button>
-          <button id="mobile-rtl-toggle" class="flex-1 px-4 py-2.5 bg-gray-100 dark:bg-gray-800 rounded-lg text-sm font-bold text-gray-700 dark:text-gray-300">Toggle RTL/LTR</button>
+          <button id="mobile-rtl-toggle" class="flex-1 px-3 py-2 bg-gray-100 dark:bg-gray-800 rounded-lg text-xs font-bold text-gray-700 dark:text-gray-300">Toggle RTL</button>
         </div>
 
-        <div class="grid grid-cols-1 gap-4 mt-6 px-3">
-          <a href="signup.html" class="w-full flex justify-center py-2.5 bg-indigo-600 text-white rounded-lg font-medium shadow-lg shadow-indigo-600/30">Signup</a>
+        <div class="grid grid-cols-1 gap-2 mt-4">
+          <a href="signup.html" class="w-full flex items-center justify-center gap-2 py-2.5 bg-indigo-600 text-white rounded-lg text-sm font-semibold shadow-md shadow-indigo-600/30">
+            Get Started
+          </a>
+          <a href="resources-guide.html" class="w-full flex items-center justify-center gap-2 py-2 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-lg text-xs font-medium">
+            <i class="fa-solid fa-compass"></i> Explore Digital Legacy Planning
+          </a>
         </div>
       </div>
     </div>
@@ -143,224 +157,561 @@
 
   <main class="flex-grow flex flex-col w-full">
     
-      <!-- Section 1: Hero -->
-      <section class="relative py-32 text-center overflow-hidden border-b border-gray-200 dark:border-gray-800">
-        <!-- Background Image with Overlay -->
-        <div class="absolute inset-0 z-0">
-          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Contact Us Background" class="w-full h-full object-cover object-center">
-          <div class="absolute inset-0 bg-gray-900/80"></div>
+    <!-- Contact Hero -->
+    <section class="relative py-20 lg:py-28 bg-gradient-to-b from-indigo-50/70 via-white to-white dark:from-gray-950 dark:via-gray-900 dark:to-gray-900 border-b border-gray-200 dark:border-gray-800 overflow-hidden">
+      <!-- Background Image: Bright, Crisp & High-Impact -->
+      <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+        <img src="images/hero-main.jpg" alt="LegacyVault Global Network" class="w-full h-full object-cover object-center opacity-90 dark:opacity-85 brightness-110 contrast-105 saturate-110 scale-105 transform">
+        <div class="absolute inset-0 bg-gradient-to-b from-white/30 via-transparent to-white dark:from-gray-950/40 dark:via-transparent dark:to-gray-950"></div>
+        <div class="absolute inset-0 opacity-15 dark:opacity-10 bg-[radial-gradient(#4f46e5_1px,transparent_1px)] [background-size:24px_24px]"></div>
+      </div>
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center max-w-4xl mx-auto space-y-6 bg-white/85 dark:bg-gray-900/85 backdrop-blur-md p-8 sm:p-12 rounded-3xl border border-white/60 dark:border-gray-800 shadow-2xl">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 text-xs font-bold border border-indigo-200 dark:border-indigo-800/60">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <i class="fa-solid fa-headset text-xs"></i> 24/7 Estate Support & Legal Inquiries
         </div>
         
-        <div class="max-w-3xl mx-auto px-4 relative z-10">
-          <h1 class="font-heading text-4xl md:text-5xl font-bold mb-6 text-white">Get in Touch</h1>
-          <p class="text-xl text-gray-200 leading-relaxed">Our security specialists and support team are here to help you.</p>
-        </div>
-      </section>
+        <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 dark:text-white tracking-tight leading-tight">
+          Get in Touch with Our <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-blue-500 dark:from-indigo-400 dark:to-blue-400">Legacy Specialists</span>
+        </h1>
+        
+        <p class="text-lg sm:text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto leading-relaxed">
+          Whether you're organizing your first digital estate plan, setting up multi-contact consensus keys, or need emergency assistance administering a loved one's vault, we are here to help.
+        </p>
 
-      <!-- Section 2 & 3: Info and Form -->
-      <section class="py-16 bg-white dark:bg-gray-900">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="grid lg:grid-cols-2 gap-16">
-            <!-- Contact Info -->
+        <div class="flex flex-wrap justify-center gap-4 pt-2 text-xs font-semibold text-gray-500 dark:text-gray-400">
+          <span class="flex items-center gap-1.5"><i class="fa-solid fa-clock text-indigo-500"></i> Average response: &lt;15 minutes</span>
+          <span class="hidden sm:inline">&bull;</span>
+          <span class="flex items-center gap-1.5"><i class="fa-solid fa-shield-halved text-emerald-500"></i> Encrypted communications</span>
+          <span class="hidden sm:inline">&bull;</span>
+          <span class="flex items-center gap-1.5"><i class="fa-solid fa-scale-balanced text-indigo-500"></i> Fiduciary & legal counsel team</span>
+        </div>
+      </div>
+    </div>
+    </section>
+
+    <!-- SECTION 1: DETAILED CONTACT CARDS -->
+    <section class="py-16 bg-white dark:bg-gray-900 border-b border-gray-100 dark:border-gray-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-bold text-indigo-600 dark:text-indigo-400 uppercase tracking-wider">Direct Access Channels</span>
+          <h2 class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white mt-1">Dedicated Support Departments</h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <!-- Card 1 -->
+          <div class="bg-gray-50 dark:bg-gray-800/40 p-6 rounded-2xl border border-gray-200 dark:border-gray-800 space-y-4 hover:border-indigo-500 dark:hover:border-indigo-500 transition group">
+            <div class="w-12 h-12 rounded-xl bg-indigo-600/10 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-xl font-bold group-hover:bg-indigo-600 group-hover:text-white transition">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
             <div>
-              <h2 class="font-heading text-3xl font-bold mb-8">Contact Information</h2>
-              <div class="space-y-6">
-                <div class="flex items-start gap-4">
-                  <div class="w-12 h-12 bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 flex items-center justify-center rounded-xl text-xl flex-shrink-0">
-                    <i class="fa-solid fa-envelope"></i>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-lg">Email Us</h4>
-                    <p class="text-gray-600 dark:text-gray-400 text-sm mb-1">For general inquiries and support</p>
-                    <a href="mailto:support@legacyvault.com" class="text-indigo-600 dark:text-indigo-400 font-medium hover:underline">support@legacyvault.com</a>
-                  </div>
-                </div>
-                <div class="flex items-start gap-4">
-                  <div class="w-12 h-12 bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 flex items-center justify-center rounded-xl text-xl flex-shrink-0">
-                    <i class="fa-solid fa-phone"></i>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-lg">Call Us</h4>
-                    <p class="text-gray-600 dark:text-gray-400 text-sm mb-1">Mon-Fri from 9am to 6pm EST</p>
-                    <a href="tel:+18005550199" class="text-indigo-600 dark:text-indigo-400 font-medium hover:underline">+1 (800) 555-0199</a>
-                  </div>
-                </div>
-                <div class="flex items-start gap-4">
-                  <div class="w-12 h-12 bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 flex items-center justify-center rounded-xl text-xl flex-shrink-0">
-                    <i class="fa-solid fa-location-dot"></i>
-                  </div>
-                  <div>
-                    <h4 class="font-bold text-lg">Headquarters</h4>
-                    <p class="text-gray-600 dark:text-gray-400 text-sm">
-                      100 Security Plaza, Suite 400<br>
-                      New York, NY 10001<br>
-                      United States
-                    </p>
-                  </div>
-                </div>
-              </div>
+              <h3 class="font-bold text-lg text-gray-900 dark:text-white">General Inquiries</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Vault setup, features, billing and personal family plans.</p>
+            </div>
+            <div class="pt-2 border-t border-gray-200 dark:border-gray-700/60 text-sm">
+              <a href="mailto:support@legacyvault.com" class="font-semibold text-indigo-600 dark:text-indigo-400 hover:underline break-all">support@legacyvault.com</a>
+              <p class="text-[11px] text-gray-500 mt-0.5">Mon–Fri: 8:00 AM – 8:00 PM EST</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-gray-50 dark:bg-gray-800/40 p-6 rounded-2xl border border-gray-200 dark:border-gray-800 space-y-4 hover:border-indigo-500 dark:hover:border-indigo-500 transition group">
+            <div class="w-12 h-12 rounded-xl bg-rose-600/10 text-rose-600 dark:text-rose-400 flex items-center justify-center text-xl font-bold group-hover:bg-rose-600 group-hover:text-white transition">
+              <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg text-gray-900 dark:text-white">Emergency Estate Desk</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Executor authorization, death verification, and access claims.</p>
+            </div>
+            <div class="pt-2 border-t border-gray-200 dark:border-gray-700/60 text-sm">
+              <a href="mailto:estate-emergency@legacyvault.com" class="font-semibold text-rose-600 dark:text-rose-400 hover:underline break-all">estate-emergency@legacyvault.com</a>
+              <p class="text-[11px] text-gray-500 mt-0.5">24/7/365 Continuous Monitoring</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-gray-50 dark:bg-gray-800/40 p-6 rounded-2xl border border-gray-200 dark:border-gray-800 space-y-4 hover:border-indigo-500 dark:hover:border-indigo-500 transition group">
+            <div class="w-12 h-12 rounded-xl bg-indigo-600/10 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-xl font-bold group-hover:bg-indigo-600 group-hover:text-white transition">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg text-gray-900 dark:text-white">Telephone Concierge</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Direct voice assistance with our estate specialists.</p>
+            </div>
+            <div class="pt-2 border-t border-gray-200 dark:border-gray-700/60 text-sm">
+              <a href="tel:+18005550199" class="font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">+1 (800) 555-0199</a>
+              <p class="text-[11px] text-gray-500 mt-0.5">Toll-Free USA & Canada</p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="bg-gray-50 dark:bg-gray-800/40 p-6 rounded-2xl border border-gray-200 dark:border-gray-800 space-y-4 hover:border-indigo-500 dark:hover:border-indigo-500 transition group">
+            <div class="w-12 h-12 rounded-xl bg-indigo-600/10 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-xl font-bold group-hover:bg-indigo-600 group-hover:text-white transition">
+              <i class="fa-solid fa-scale-balanced"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg text-gray-900 dark:text-white">Legal & Attorney Team</h3>
+              <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Probate attorneys, RUFADAA integration, and fiduciary partnerships.</p>
+            </div>
+            <div class="pt-2 border-t border-gray-200 dark:border-gray-700/60 text-sm">
+              <a href="mailto:legal@legacyvault.com" class="font-semibold text-indigo-600 dark:text-indigo-400 hover:underline break-all">legal@legacyvault.com</a>
+              <p class="text-[11px] text-gray-500 mt-0.5">Direct Counsel Inquiries</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 2: INTERACTIVE CONTACT FORM & GLOBAL LOCATIONS -->
+    <section class="py-16 lg:py-24 bg-gray-50 dark:bg-gray-950">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- Contact Form (7 cols) -->
+          <div class="lg:col-span-7 bg-white dark:bg-gray-900 p-8 sm:p-10 rounded-3xl border border-gray-200 dark:border-gray-800 shadow-xl space-y-6">
+            <div>
+              <span class="text-xs font-bold text-indigo-600 dark:text-indigo-400 uppercase tracking-wider">Send a Secure Message</span>
+              <h2 class="font-heading text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white mt-1">Contact Our Advisory Team</h2>
+              <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">
+                Fill out the form below and an estate specialist will reach out within 1 business day.
+              </p>
+            </div>
+
+            <form class="space-y-5" onsubmit="event.preventDefault(); const btn=this.querySelector('button[type=submit]'); btn.innerHTML='<i class="fa-solid fa-circle-check mr-2"></i> Message Sent Successfully!'; btn.classList.remove('bg-indigo-600'); btn.classList.add('bg-emerald-600'); setTimeout(() => { btn.innerHTML='Send Message'; btn.classList.remove('bg-emerald-600'); btn.classList.add('bg-indigo-600'); this.reset(); }, 4000);">
               
-              <div class="mt-8 pt-8 border-t border-gray-200 dark:border-gray-800">
-                <h4 class="font-bold text-gray-900 dark:text-white mb-4 uppercase tracking-wider text-sm">Follow Us</h4>
-                <div class="flex space-x-4 rtl:space-x-reverse">
-                  <a href="#" class="w-10 h-10 bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 hover:bg-indigo-600 hover:text-white rounded-full flex items-center justify-center transition"><i class="fa-brands fa-twitter"></i></a>
-                  <a href="#" class="w-10 h-10 bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 hover:bg-indigo-600 hover:text-white rounded-full flex items-center justify-center transition"><i class="fa-brands fa-linkedin"></i></a>
-                  <a href="#" class="w-10 h-10 bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 hover:bg-indigo-600 hover:text-white rounded-full flex items-center justify-center transition"><i class="fa-brands fa-facebook"></i></a>
-                  <a href="#" class="w-10 h-10 bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400 hover:bg-indigo-600 hover:text-white rounded-full flex items-center justify-center transition"><i class="fa-brands fa-instagram"></i></a>
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-xs font-bold text-gray-700 dark:text-gray-300 uppercase tracking-wider mb-2">Your Name *</label>
+                  <input type="text" required placeholder="Alexander Vance" class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-700 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white focus:ring-2 focus:ring-indigo-500 focus:bg-white dark:focus:bg-gray-900 outline-none text-sm transition">
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-gray-700 dark:text-gray-300 uppercase tracking-wider mb-2">Email Address *</label>
+                  <input type="email" required placeholder="alexander@example.com" class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-700 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white focus:ring-2 focus:ring-indigo-500 focus:bg-white dark:focus:bg-gray-900 outline-none text-sm transition">
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block text-xs font-bold text-gray-700 dark:text-gray-300 uppercase tracking-wider mb-2">Phone Number</label>
+                  <input type="tel" placeholder="+1 (555) 012-3456" class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-700 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white focus:ring-2 focus:ring-indigo-500 focus:bg-white dark:focus:bg-gray-900 outline-none text-sm transition">
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-gray-700 dark:text-gray-300 uppercase tracking-wider mb-2">Inquiry Department *</label>
+                  <select required class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-700 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white focus:ring-2 focus:ring-indigo-500 focus:bg-white dark:focus:bg-gray-900 outline-none text-sm transition">
+                    <option value="planning">Digital Estate Planning Guidance</option>
+                    <option value="vault">Password & Account Management Vault</option>
+                    <option value="trusted">Trusted Contacts & Verification Grace Period</option>
+                    <option value="executor">Emergency Executor Access Request</option>
+                    <option value="legal">Attorney & Legal Partner Program</option>
+                    <option value="other">General Technical Support</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-gray-700 dark:text-gray-300 uppercase tracking-wider mb-2">Subject *</label>
+                <input type="text" required placeholder="Question about designating a secondary digital executor..." class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-700 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white focus:ring-2 focus:ring-indigo-500 focus:bg-white dark:focus:bg-gray-900 outline-none text-sm transition">
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-gray-700 dark:text-gray-300 uppercase tracking-wider mb-2">Message Details *</label>
+                <textarea rows="5" required placeholder="Please provide any details about your estate planning questions, timeline, or specific digital assets..." class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-700 bg-gray-50 dark:bg-gray-800 text-gray-900 dark:text-white focus:ring-2 focus:ring-indigo-500 focus:bg-white dark:focus:bg-gray-900 outline-none text-sm transition"></textarea>
+              </div>
+
+              <div class="flex items-start gap-3 pt-1">
+                <input type="checkbox" id="privacy-consent" required class="mt-1 rounded text-indigo-600 focus:ring-indigo-500">
+                <label for="privacy-consent" class="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
+                  I agree to have my inquiry processed under LegacyVault's strict Zero-Knowledge privacy principles and confidential client-fiduciary standards.
+                </label>
+              </div>
+
+              <button type="submit" class="w-full py-4 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl transition shadow-lg shadow-indigo-600/30 text-base flex items-center justify-center gap-2">
+                <span>Send Message</span>
+                <i class="fa-solid fa-paper-plane text-sm"></i>
+              </button>
+            </form>
+          </div>
+
+          <!-- Office Details & Trust Info (5 cols) -->
+          <div class="lg:col-span-5 space-y-6">
+            
+            <!-- Global HQ Card -->
+            <div class="bg-white dark:bg-gray-900 p-6 sm:p-8 rounded-3xl border border-gray-200 dark:border-gray-800 shadow-md space-y-4">
+              <div class="flex items-center gap-3 border-b border-gray-100 dark:border-gray-800 pb-4">
+                <div class="w-10 h-10 rounded-xl bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 flex items-center justify-center font-bold">
+                  <i class="fa-solid fa-building-columns"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-lg text-gray-900 dark:text-white">Global Headquarters</h3>
+                  <p class="text-xs text-gray-500">Financial District, New York</p>
+                </div>
+              </div>
+
+              <div class="space-y-3 text-sm text-gray-600 dark:text-gray-300">
+                <div class="flex items-start gap-3">
+                  <i class="fa-solid fa-location-dot text-indigo-500 mt-1 flex-shrink-0"></i>
+                  <span>One World Trade Center, Suite 4400<br>New York, NY 10007, United States</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <i class="fa-solid fa-phone text-indigo-500 flex-shrink-0"></i>
+                  <a href="tel:+18005550199" class="hover:text-indigo-600 font-semibold">+1 (800) 555-0199</a>
+                </div>
+                <div class="flex items-center gap-3">
+                  <i class="fa-solid fa-envelope text-indigo-500 flex-shrink-0"></i>
+                  <a href="mailto:ny-hq@legacyvault.com" class="hover:text-indigo-600">ny-hq@legacyvault.com</a>
+                </div>
+                <div class="flex items-center gap-3">
+                  <i class="fa-solid fa-shield-halved text-emerald-500 flex-shrink-0"></i>
+                  <span class="text-xs text-gray-500">Physical security clearance required for in-person consultations</span>
                 </div>
               </div>
             </div>
 
-            <!-- Form -->
-            <div class="bg-gray-50 dark:bg-gray-800/50 p-8 rounded-2xl border border-gray-200 dark:border-gray-800 shadow-sm">
-              <h3 class="font-bold text-2xl mb-6">Send a Message</h3>
-              <form class="space-y-4" onsubmit="event.preventDefault(); alert('Message Sent!');">
-                <div class="grid grid-cols-2 gap-4">
-                  <div>
-                    <label class="block text-sm font-medium mb-1">Full Name</label>
-                    <input type="text" required class="w-full px-4 py-2.5 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 focus:ring-2 focus:ring-indigo-500 outline-none transition">
-                  </div>
-                  <div>
-                    <label class="block text-sm font-medium mb-1">Phone</label>
-                    <input type="tel" class="w-full px-4 py-2.5 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 focus:ring-2 focus:ring-indigo-500 outline-none transition">
-                  </div>
+            <!-- European Office Card -->
+            <div class="bg-white dark:bg-gray-900 p-6 sm:p-8 rounded-3xl border border-gray-200 dark:border-gray-800 shadow-md space-y-4">
+              <div class="flex items-center gap-3 border-b border-gray-100 dark:border-gray-800 pb-4">
+                <div class="w-10 h-10 rounded-xl bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 flex items-center justify-center font-bold">
+                  <i class="fa-solid fa-landmark-flag"></i>
                 </div>
                 <div>
-                  <label class="block text-sm font-medium mb-1">Email Address</label>
-                  <input type="email" required class="w-full px-4 py-2.5 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 focus:ring-2 focus:ring-indigo-500 outline-none transition">
+                  <h3 class="font-bold text-lg text-gray-900 dark:text-white">European Regulatory Office</h3>
+                  <p class="text-xs text-gray-500">GDPR Compliance Hub, Brussels</p>
                 </div>
-                <div>
-                  <label class="block text-sm font-medium mb-1">Subject</label>
-                  <input type="text" required class="w-full px-4 py-2.5 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 focus:ring-2 focus:ring-indigo-500 outline-none transition">
+              </div>
+
+              <div class="space-y-3 text-sm text-gray-600 dark:text-gray-300">
+                <div class="flex items-start gap-3">
+                  <i class="fa-solid fa-location-dot text-indigo-500 mt-1 flex-shrink-0"></i>
+                  <span>Boulevard du Jardin Botanique 20<br>1000 Brussels, Belgium</span>
                 </div>
-                <div>
-                  <label class="block text-sm font-medium mb-1">Message</label>
-                  <textarea rows="4" required class="w-full px-4 py-2.5 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 focus:ring-2 focus:ring-indigo-500 outline-none transition"></textarea>
+                <div class="flex items-center gap-3">
+                  <i class="fa-solid fa-phone text-indigo-500 flex-shrink-0"></i>
+                  <a href="tel:+442079460912" class="hover:text-indigo-600 font-semibold">+44 20 7946 0912</a>
                 </div>
-                <button type="submit" class="w-full py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-medium rounded-lg transition shadow-lg">Send Message</button>
-              </form>
+                <div class="flex items-center gap-3">
+                  <i class="fa-solid fa-envelope text-indigo-500 flex-shrink-0"></i>
+                  <a href="mailto:eu-privacy@legacyvault.com" class="hover:text-indigo-600">eu-privacy@legacyvault.com</a>
+                </div>
+              </div>
             </div>
+
+            <!-- Emergency Dispatch Alert Box -->
+            <div class="bg-gradient-to-tr from-indigo-900 to-gray-900 p-6 rounded-3xl text-white space-y-3 border border-indigo-800/60 shadow-xl">
+              <div class="flex items-center gap-2.5 text-amber-400 font-bold text-sm">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <span>Are You a Designated Executor?</span>
+              </div>
+              <p class="text-xs text-gray-300 leading-relaxed">
+                If you are a designated trusted contact or court-appointed fiduciary requesting urgent release of an encrypted vault, please visit the emergency verification portal.
+              </p>
+              <a href="signup.html" class="inline-flex items-center gap-2 text-xs font-bold text-indigo-300 hover:text-white transition">
+                <span>Access Executor Verification Center</span>
+                <i class="fa-solid fa-arrow-right text-[10px]"></i>
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 3: INTERACTIVE MAP WITH OVERLAY -->
+    <section class="w-full relative bg-gray-100 dark:bg-gray-800 border-t border-b border-gray-200 dark:border-gray-800">
+      
+      <!-- Interactive Google Map Embed -->
+      <div class="w-full h-[450px] lg:h-[550px] relative z-0">
+        <iframe 
+          title="LegacyVault Global Headquarters Location"
+          class="w-full h-full border-0 grayscale-[25%] contrast-[105%]"
+          src="https://maps.google.com/maps?q=One%20World%20Trade%20Center,%20New%20York&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+      <!-- Floating Map Info Badge -->
+      <div class="absolute bottom-6 left-4 sm:left-8 z-10 max-w-sm w-full bg-white/95 dark:bg-gray-900/95 backdrop-blur-md p-6 rounded-2xl border border-gray-200/80 dark:border-gray-700/80 shadow-2xl space-y-3">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-bold text-sm">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-sm text-gray-900 dark:text-white">LegacyVault Headquarters</h4>
+            <p class="text-[11px] text-gray-500">One World Trade Center, Suite 4400</p>
           </div>
         </div>
-      </section>
-
-      <!-- Section 4: Map -->
-      <section class="w-full">
-        <div class="w-full h-[400px] md:h-[500px] bg-gray-200 dark:bg-gray-800 relative">
-          <!-- Placeholder map -->
-          <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" src="https://maps.google.com/maps?q=New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <p class="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">
+          Conveniently located near the World Trade Center Transportation Hub. Visitor check-in requires photo identification at Security Desk A.
+        </p>
+        <div class="pt-1 flex items-center justify-between">
+          <a href="https://maps.google.com/?q=One+World+Trade+Center+New+York" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:underline flex items-center gap-1">
+            <span>Get Directions in Google Maps</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+          </a>
+          <span class="text-[10px] bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-400 px-2 py-0.5 rounded font-semibold">Open Mon-Fri</span>
         </div>
-      </section>
+      </div>
 
-      <!-- Section 5: FAQ -->
-      <section class="py-16 bg-gray-50 dark:bg-gray-950">
-        <div class="max-w-4xl mx-auto px-4">
-          <h2 class="font-heading text-3xl font-bold mb-8 text-center">Frequently Asked Questions</h2>
-          <div class="space-y-4">
-            <details class="group bg-white dark:bg-gray-900 p-6 rounded-lg border border-gray-200 dark:border-gray-800">
-              <summary class="w-full flex justify-between items-center gap-4 text-left cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-                <span class="font-bold text-lg">How secure is my data?</span>
-                <i class="fa-solid fa-chevron-down flex-shrink-0 text-gray-500 group-hover:text-indigo-600 transition group-open:rotate-180"></i>
-              </summary>
-              <div class="mt-4">
-                <p class="text-gray-600 dark:text-gray-400 text-sm">We use end-to-end AES-256 encryption. Our zero-knowledge architecture ensures that not even our employees can access your unencrypted data.</p>
-              </div>
-            </details>
-            <details class="group bg-white dark:bg-gray-900 p-6 rounded-lg border border-gray-200 dark:border-gray-800">
-              <summary class="w-full flex justify-between items-center gap-4 text-left cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-                <span class="font-bold text-lg">How does a legacy contact get access?</span>
-                <i class="fa-solid fa-chevron-down flex-shrink-0 text-gray-500 group-hover:text-indigo-600 transition group-open:rotate-180"></i>
-              </summary>
-              <div class="mt-4">
-                <p class="text-gray-600 dark:text-gray-400 text-sm">A contact must request access. You specify a wait period (e.g., 7 days). If you do not explicitly deny the request within that time, the vault is released to them.</p>
-              </div>
-            </details>
+    </section>
+
+    <!-- SECTION 4: EXPANDED, COMPREHENSIVE FAQ SECTION -->
+    <section class="py-20 lg:py-28 bg-white dark:bg-gray-900" id="faq">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        
+        <div class="text-center space-y-3">
+          <span class="text-xs font-bold text-indigo-600 dark:text-indigo-400 uppercase tracking-wider">Frequently Asked Questions</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white">
+            Everything You Need to Know
+          </h2>
+          <p class="text-gray-600 dark:text-gray-400 text-sm sm:text-base">
+            Detailed answers regarding our security architecture, trusted contact protocols, and digital estate administration.
+          </p>
+        </div>
+
+        <!-- FAQ Accordion Items -->
+        <div class="space-y-4">
+          
+          <!-- FAQ 1 -->
+          <details class="group bg-gray-50 dark:bg-gray-800/40 p-6 rounded-2xl border border-gray-200 dark:border-gray-800 transition open:bg-indigo-50/40 dark:open:bg-indigo-950/20 open:border-indigo-200 dark:open:border-indigo-800">
+            <summary class="w-full flex justify-between items-center gap-4 text-left cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+              <span class="font-bold text-base sm:text-lg text-gray-900 dark:text-white flex items-center gap-3">
+                <i class="fa-solid fa-shield-halved text-indigo-600 dark:text-indigo-400 text-base"></i>
+                <span>How does Zero-Knowledge Encryption protect my passwords & digital assets?</span>
+              </span>
+              <i class="fa-solid fa-chevron-down text-sm text-gray-400 group-hover:text-indigo-600 transition group-open:rotate-180 flex-shrink-0"></i>
+            </summary>
+            <div class="mt-4 text-sm text-gray-600 dark:text-gray-300 leading-relaxed border-t border-gray-200 dark:border-gray-700/60 pt-4 space-y-2">
+              <p>
+                Zero-Knowledge architecture means that your master password is never transmitted across the network or stored on our servers. Your browser uses the <strong>Argon2id</strong> algorithm to generate a 256-bit AES encryption key locally on your device.
+              </p>
+              <p>
+                All data is encrypted before it leaves your machine. Even if our cloud database were compromised or subpoenaed, attackers and third parties would only obtain mathematically indecipherable ciphertexts.
+              </p>
+            </div>
+          </details>
+
+          <!-- FAQ 2 -->
+          <details class="group bg-gray-50 dark:bg-gray-800/40 p-6 rounded-2xl border border-gray-200 dark:border-gray-800 transition open:bg-indigo-50/40 dark:open:bg-indigo-950/20 open:border-indigo-200 dark:open:border-indigo-800">
+            <summary class="w-full flex justify-between items-center gap-4 text-left cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+              <span class="font-bold text-base sm:text-lg text-gray-900 dark:text-white flex items-center gap-3">
+                <i class="fa-solid fa-heart-pulse text-indigo-600 dark:text-indigo-400 text-base"></i>
+                <span>How does the Dead Man's Switch / Inactivity Heartbeat prevent false alarms?</span>
+              </span>
+              <i class="fa-solid fa-chevron-down text-sm text-gray-400 group-hover:text-indigo-600 transition group-open:rotate-180 flex-shrink-0"></i>
+            </summary>
+            <div class="mt-4 text-sm text-gray-600 dark:text-gray-300 leading-relaxed border-t border-gray-200 dark:border-gray-700/60 pt-4 space-y-2">
+              <p>
+                Our protocol is designed with strict anti-premature release safeguards. If a periodic check-in goes unanswered or an access claim is initiated by a contact, a <strong>mandatory safety grace period</strong> (customizable from 14 to 60 days) begins immediately.
+              </p>
+              <p>
+                During this grace period, multiple redundant notifications are sent via SMS, automated voice call, email, and push notifications to all your registered devices. You can abort the access request with a single tap if it is a false alarm.
+              </p>
+            </div>
+          </details>
+
+          <!-- FAQ 3 -->
+          <details class="group bg-gray-50 dark:bg-gray-800/40 p-6 rounded-2xl border border-gray-200 dark:border-gray-800 transition open:bg-indigo-50/40 dark:open:bg-indigo-950/20 open:border-indigo-200 dark:open:border-indigo-800">
+            <summary class="w-full flex justify-between items-center gap-4 text-left cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+              <span class="font-bold text-base sm:text-lg text-gray-900 dark:text-white flex items-center gap-3">
+                <i class="fa-solid fa-scale-balanced text-indigo-600 dark:text-indigo-400 text-base"></i>
+                <span>Is a Digital Will on LegacyVault legally valid under US & International Law?</span>
+              </span>
+              <i class="fa-solid fa-chevron-down text-sm text-gray-400 group-hover:text-indigo-600 transition group-open:rotate-180 flex-shrink-0"></i>
+            </summary>
+            <div class="mt-4 text-sm text-gray-600 dark:text-gray-300 leading-relaxed border-t border-gray-200 dark:border-gray-700/60 pt-4 space-y-2">
+              <p>
+                Yes. LegacyVault is engineered around the <strong>Revised Uniform Fiduciary Access to Digital Assets Act (RUFADAA)</strong>, enacted in nearly all 50 US states. Under RUFADAA Section 4, online estate tools hold the highest statutory legal priority—superseding general clauses in paper wills and overriding restrictive service provider terms of service.
+              </p>
+              <p>
+                We provide an attorney-ready digital annex that can be physically appended to your Last Will & Testament or Living Trust.
+              </p>
+            </div>
+          </details>
+
+          <!-- FAQ 4 -->
+          <details class="group bg-gray-50 dark:bg-gray-800/40 p-6 rounded-2xl border border-gray-200 dark:border-gray-800 transition open:bg-indigo-50/40 dark:open:bg-indigo-950/20 open:border-indigo-200 dark:open:border-indigo-800">
+            <summary class="w-full flex justify-between items-center gap-4 text-left cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+              <span class="font-bold text-base sm:text-lg text-gray-900 dark:text-white flex items-center gap-3">
+                <i class="fa-solid fa-users text-indigo-600 dark:text-indigo-400 text-base"></i>
+                <span>Can I give different family members access to different accounts?</span>
+              </span>
+              <i class="fa-solid fa-chevron-down text-sm text-gray-400 group-hover:text-indigo-600 transition group-open:rotate-180 flex-shrink-0"></i>
+            </summary>
+            <div class="mt-4 text-sm text-gray-600 dark:text-gray-300 leading-relaxed border-t border-gray-200 dark:border-gray-700/60 pt-4 space-y-2">
+              <p>
+                Absolutely. You have total granular control. You can assign your spouse access to household utility and banking accounts, give your children access to family photo archives and personal video letters, while designating your attorney exclusively for tax portals and corporate contracts.
+              </p>
+              <p>
+                Contacts only receive decryption keys for the specific items you have allocated to them.
+              </p>
+            </div>
+          </details>
+
+          <!-- FAQ 5 -->
+          <details class="group bg-gray-50 dark:bg-gray-800/40 p-6 rounded-2xl border border-gray-200 dark:border-gray-800 transition open:bg-indigo-50/40 dark:open:bg-indigo-950/20 open:border-indigo-200 dark:open:border-indigo-800">
+            <summary class="w-full flex justify-between items-center gap-4 text-left cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+              <span class="font-bold text-base sm:text-lg text-gray-900 dark:text-white flex items-center gap-3">
+                <i class="fa-brands fa-bitcoin text-indigo-600 dark:text-indigo-400 text-base"></i>
+                <span>How are cryptocurrency seed phrases and hardware wallets handled?</span>
+              </span>
+              <i class="fa-solid fa-chevron-down text-sm text-gray-400 group-hover:text-indigo-600 transition group-open:rotate-180 flex-shrink-0"></i>
+            </summary>
+            <div class="mt-4 text-sm text-gray-600 dark:text-gray-300 leading-relaxed border-t border-gray-200 dark:border-gray-700/60 pt-4 space-y-2">
+              <p>
+                We utilize <strong>Shamir's Secret Sharing (SSS)</strong>. A 12 or 24-word recovery seed can be cryptographically split into 3 mathematical shards with a 2-of-3 threshold requirement.
+              </p>
+              <p>
+                One shard is held by your primary heir, one by your family attorney, and one in your encrypted LegacyVault. No single party can reconstruct your wallet seeds without quorum cooperation.
+              </p>
+            </div>
+          </details>
+
+          <!-- FAQ 6 -->
+          <details class="group bg-gray-50 dark:bg-gray-800/40 p-6 rounded-2xl border border-gray-200 dark:border-gray-800 transition open:bg-indigo-50/40 dark:open:bg-indigo-950/20 open:border-indigo-200 dark:open:border-indigo-800">
+            <summary class="w-full flex justify-between items-center gap-4 text-left cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+              <span class="font-bold text-base sm:text-lg text-gray-900 dark:text-white flex items-center gap-3">
+                <i class="fa-solid fa-download text-indigo-600 dark:text-indigo-400 text-base"></i>
+                <span>What happens if LegacyVault ever goes out of business?</span>
+              </span>
+              <i class="fa-solid fa-chevron-down text-sm text-gray-400 group-hover:text-indigo-600 transition group-open:rotate-180 flex-shrink-0"></i>
+            </summary>
+            <div class="mt-4 text-sm text-gray-600 dark:text-gray-300 leading-relaxed border-t border-gray-200 dark:border-gray-700/60 pt-4 space-y-2">
+              <p>
+                You are never locked into our cloud. At any time, you can export an offline encrypted JSON container accompanied by our open-source, client-side decryption tool (LegacyVault Escrow Kit).
+              </p>
+              <p>
+                This standalone utility can run offline in any web browser without needing an internet connection or our backend servers.
+              </p>
+            </div>
+          </details>
+
+        </div>
+
+        <!-- Still have questions footer banner -->
+        <div class="bg-gray-50 dark:bg-gray-800/50 p-8 rounded-2xl border border-gray-200 dark:border-gray-800 text-center space-y-3">
+          <h4 class="font-bold text-lg text-gray-900 dark:text-white">Still have questions about your digital estate?</h4>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 max-w-xl mx-auto">
+            Our estate specialists are available for confidential consultations. Call toll-free or book an introductory video call.
+          </p>
+          <div class="pt-2 flex flex-wrap justify-center gap-3">
+            <a href="tel:+18005550199" class="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl text-xs transition flex items-center gap-2">
+              <i class="fa-solid fa-phone"></i> Call +1 (800) 555-0199
+            </a>
+            <a href="resources-guide.html" class="px-5 py-2.5 bg-white dark:bg-gray-900 border border-gray-300 dark:border-gray-700 hover:border-indigo-600 text-gray-700 dark:text-gray-300 font-semibold rounded-xl text-xs transition flex items-center gap-2">
+              <i class="fa-solid fa-book-open text-indigo-600"></i> Read Digital Legacy Guide
+            </a>
           </div>
         </div>
-      </section>
-    
+
+      </div>
+    </section>
+
   </main>
 
   
   <!-- FOOTER -->
-  <footer class="bg-gray-50 dark:bg-gray-950 pt-16 pb-8 border-t border-gray-200 dark:border-gray-800 mt-auto">
+  <footer class="bg-gray-950 text-gray-300 pt-16 pb-8 border-t border-gray-800 mt-auto">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 lg:gap-8 mb-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 mb-12">
         
         <!-- Brand -->
-        <div class="lg:col-span-2 space-y-6">
-          <a href="index.html" class="flex items-center gap-2 group">
-            <div class="w-10 h-10 bg-indigo-600 rounded-lg flex items-center justify-center text-white font-bold text-xl">
+        <div class="lg:col-span-2 space-y-5">
+          <a href="index.html" class="flex items-center gap-3 group">
+            <div class="w-10 h-10 bg-gradient-to-tr from-indigo-600 to-indigo-500 rounded-xl flex items-center justify-center text-white font-bold text-xl group-hover:scale-105 transition-transform shadow-md shadow-indigo-600/30 flex-shrink-0 logo-box">
               <i class="fa-solid fa-shield-halved"></i>
             </div>
-            <span class="font-bold text-2xl text-gray-900 dark:text-white tracking-tight">Legacy<span class="text-indigo-600 dark:text-indigo-400">Vault</span></span>
+            <div class="flex flex-col">
+              <span class="font-bold text-xl sm:text-2xl text-white tracking-tight leading-none">Legacy<span class="text-indigo-400">Vault</span></span>
+              <span class="text-[10px] text-gray-400 font-medium tracking-wide uppercase mt-0.5">Digital Estate & Password Legacy</span>
+            </div>
           </a>
-          <p class="text-gray-600 dark:text-gray-400 leading-relaxed max-w-sm">
-            Providing peace of mind through secure digital estate planning. We protect your digital legacy, passwords, and critical accounts for the ones you trust most.
+          <p class="text-gray-400 text-sm leading-relaxed max-w-sm">
+            Empowering individuals and families to secure, catalog, and seamlessly transfer passwords, crypto assets, accounts, and confidential estate directives with zero-knowledge military-grade encryption.
           </p>
-          <div class="flex space-x-5">
-            <a href="#" class="text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-xl transition"><i class="fa-brands fa-x-twitter"></i></a>
-            <a href="#" class="text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-xl transition"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="#" class="text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-xl transition"><i class="fa-brands fa-facebook"></i></a>
-            <a href="#" class="text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 text-xl transition"><i class="fa-brands fa-instagram"></i></a>
+          <div class="flex space-x-3 pt-2">
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-lg bg-gray-900 flex items-center justify-center text-white hover:bg-indigo-600 transition shadow-sm" aria-label="X (formerly Twitter)" title="X (formerly Twitter)">
+              <svg style="width: 15px; height: 15px; fill: #ffffff; display: block;" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#ffffff" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-lg bg-gray-900 flex items-center justify-center text-white hover:bg-indigo-600 transition shadow-sm text-sm" aria-label="LinkedIn" title="LinkedIn">
+              <i class="fa-brands fa-linkedin-in text-base text-white"></i>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-lg bg-gray-900 flex items-center justify-center text-white hover:bg-indigo-600 transition shadow-sm text-sm" aria-label="GitHub" title="GitHub">
+              <i class="fa-brands fa-github text-base text-white"></i>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-lg bg-gray-900 flex items-center justify-center text-white hover:bg-indigo-600 transition shadow-sm text-sm" aria-label="YouTube" title="YouTube">
+              <i class="fa-brands fa-youtube text-base text-white"></i>
+            </a>
           </div>
         </div>
 
-        <!-- Quick Links -->
+        <!-- Dedicated Core Solutions -->
         <div>
-          <h4 class="font-bold text-gray-900 dark:text-white mb-6 uppercase tracking-wider text-sm">Quick Links</h4>
-          <ul class="space-y-4">
-            <li><a href="about.html" class="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">About Us</a></li>
-            <li><a href="home2.html" class="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Features</a></li>
-            <li><a href="blog.html" class="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Security Blog</a></li>
-            <li><a href="contact.html" class="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Contact Support</a></li>
+          <h4 class="font-semibold text-white mb-5 uppercase tracking-wider text-xs">Dedicated Solutions</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="digital-estate-planning.html" class="text-gray-400 hover:text-indigo-400 transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-[10px] text-indigo-500"></i> Digital Estate Planning</a></li>
+            <li><a href="password-account-management.html" class="text-gray-400 hover:text-indigo-400 transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-[10px] text-indigo-500"></i> Password & Account Vault</a></li>
+            <li><a href="trusted-contacts.html" class="text-gray-400 hover:text-indigo-400 transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-[10px] text-indigo-500"></i> Trusted Contacts Setup</a></li>
+            <li><a href="security-privacy.html" class="text-gray-400 hover:text-indigo-400 transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-[10px] text-indigo-500"></i> Security & Zero-Knowledge</a></li>
+            <li><a href="resources-guide.html" class="text-gray-400 hover:text-indigo-400 transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-[10px] text-indigo-500"></i> Digital Legacy Guide</a></li>
           </ul>
         </div>
 
-        <!-- Solutions -->
+        <!-- Resources & Guides -->
         <div>
-          <h4 class="font-bold text-gray-900 dark:text-white mb-6 uppercase tracking-wider text-sm">Solutions</h4>
-          <ul class="space-y-4">
-            <li><a href="#" class="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Password Legacy</a></li>
-            <li><a href="#" class="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Digital Vaults</a></li>
-            <li><a href="#" class="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Legacy Contacts</a></li>
-            <li><a href="#" class="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Family Plans</a></li>
+          <h4 class="font-semibold text-white mb-5 uppercase tracking-wider text-xs">Knowledge & Guide</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="resources-guide.html#checklist" class="text-gray-400 hover:text-indigo-400 transition">Estate Planning Checklist</a></li>
+            <li><a href="resources-guide.html#legal" class="text-gray-400 hover:text-indigo-400 transition">RUFADAA Compliance</a></li>
+            <li><a href="resources-guide.html#executor" class="text-gray-400 hover:text-indigo-400 transition">Digital Executor Guide</a></li>
+            <li><a href="blog.html" class="text-gray-400 hover:text-indigo-400 transition">Security & Privacy Blog</a></li>
+            <li><a href="dashboard.html" class="text-gray-400 hover:text-indigo-400 transition">Live Vault Demo</a></li>
           </ul>
         </div>
 
-        <!-- Legal & Trust -->
+        <!-- Legal & Compliance -->
         <div>
-          <h4 class="font-bold text-gray-900 dark:text-white mb-6 uppercase tracking-wider text-sm">Legal & Trust</h4>
-          <ul class="space-y-4">
-            <li><a href="#" class="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Privacy Policy</a></li>
-            <li><a href="#" class="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Terms of Service</a></li>
-            <li><a href="#" class="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Security Overview</a></li>
-            <li><a href="#" class="text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">Compliance</a></li>
+          <h4 class="font-semibold text-white mb-5 uppercase tracking-wider text-xs">Trust & Legal</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="security-privacy.html#encryption" class="text-gray-400 hover:text-indigo-400 transition">AES-256 Architecture</a></li>
+            <li><a href="contact.html" class="text-gray-400 hover:text-indigo-400 transition">Legal Counsel Inquiries</a></li>
+            <li><a href="about.html" class="text-gray-400 hover:text-indigo-400 transition">About Our Mission</a></li>
+            <li><a href="contact.html" class="text-gray-400 hover:text-indigo-400 transition">Contact Support</a></li>
+            <li class="pt-2">
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-green-950/60 text-green-400 border border-green-800 text-[11px] font-medium">
+                <i class="fa-solid fa-circle-check text-[9px]"></i> Zero-Knowledge Audited
+              </span>
+            </li>
           </ul>
         </div>
       </div>
 
-      <div class="border-t border-gray-200 dark:border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-        <p class="text-gray-500 dark:text-gray-500 text-sm">
-          &copy; 2026 LegacyVault Inc. All rights reserved. Built with military-grade encryption.
+      <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+        <p>
+          &copy; 2026 LegacyVault Inc. All rights reserved. Digital Estate Planning & Password Legacy Service.
         </p>
-        <div class="flex items-center gap-4">
-          <div class="flex items-center gap-2 text-sm text-gray-500">
-            <i class="fa-solid fa-lock text-green-500"></i>
-            <span>256-bit AES Encryption</span>
-          </div>
-          <div class="flex items-center gap-2 text-sm text-gray-500">
-            <i class="fa-solid fa-server text-indigo-500"></i>
-            <span>Zero-Knowledge Architecture</span>
-          </div>
+        <div class="flex items-center gap-6">
+          <a href="security-privacy.html" class="hover:text-gray-400 transition">Security Policy</a>
+          <a href="contact.html" class="hover:text-gray-400 transition">Terms of Service</a>
+          <a href="contact.html" class="hover:text-gray-400 transition">Privacy Practices</a>
         </div>
       </div>
     </div>
   </footer>
 
   <!-- Scroll to Top -->
-  <button id="scroll-to-top" class="fixed bottom-8 right-8 w-12 h-12 bg-indigo-600 text-white rounded-full shadow-lg flex items-center justify-center opacity-0 translate-y-10 transition-all duration-300 pointer-events-none hover:bg-indigo-700 z-40" aria-label="Scroll to top">
-    <i class="fa-solid fa-arrow-up"></i>
+  <button id="scroll-to-top" class="fixed bottom-8 right-8 w-11 h-11 bg-indigo-600 text-white rounded-xl shadow-xl flex items-center justify-center opacity-0 translate-y-10 transition-all duration-300 pointer-events-none hover:bg-indigo-700 z-40" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up text-sm"></i>
   </button>
 
 
